@@ -1,0 +1,21 @@
+# Mac
+.DS_Store
+
+# Node / React (frontend)
+node_modules/
+dist/
+.vite/
+.env
+.env.*.local
+
+# Java / Spring (backend)
+target/
+*.log
+*.iml
+.idea/
+.project
+.settings/
+.classpath
+
+# Uploads or local storage
+uploads/
